@@ -2,7 +2,7 @@
   "name": "shipnow-94930",
   "version": "1.0.0",
   "private": true,
-  "description": "ShipNow | Programación Backend III · Comisión 94930 · Módulo 1",
+  "description": "ShipNow | Programación Backend III · Comisión 94930 · Módulos 1 y 2",
   "type": "module",
   "engines": {
     "node": ">=22"
@@ -10,7 +10,7 @@
   "scripts": {
     "start": "node src/server.js",
     "dev": "node --watch src/server.js",
-    "test": "node --test tests/base.test.js",
+    "test": "node --test tests/base.test.js tests/mocks.test.js",
     "test:integration": "node --test tests/mongo.test.js"
   },
   "dependencies": {

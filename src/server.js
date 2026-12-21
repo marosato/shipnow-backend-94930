@@ -1,10 +1,10 @@
 import { config } from './config/index.js';
-import { app } from './app.js';
+import { createApp } from './app.js';
 import { connect, disconnect } from './repositories/database.js';
 
 try {
   await connect(config.mongoUri);
-  const server = app.listen(config.port, '127.0.0.1', async error => {
+  const server = createApp(config.nodeEnv).listen(config.port, '127.0.0.1', async error => {
     if (error) {
       console.error('No se pudo abrir el puerto ' + config.port + '. Verificá si está ocupado.');
       await disconnect();
